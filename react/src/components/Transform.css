@@ -1,0 +1,44 @@
+.transform {
+  padding: 80px 40px 60px;
+  text-align: center;
+}
+
+.transform-container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.transform-title {
+  font-size: 56px;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.transform-title .text-dark {
+  color: #1a1a1a;
+}
+
+.transform-title .text-light {
+  color: #d0d0d0;
+}
+
+.transform-title em {
+  font-style: italic;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+@media (max-width: 1024px) {
+  .transform-title {
+    font-size: 42px;
+  }
+}
+
+@media (max-width: 768px) {
+  .transform {
+    padding: 60px 20px 40px;
+  }
+  
+  .transform-title {
+    font-size: 32px;
+  }
+}

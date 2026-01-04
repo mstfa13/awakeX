@@ -1,0 +1,844 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="theme-color" content="#1a1a1a">
+    <meta name="description" content="Awake Agency - Egypt's Leading Design Studio. Transform your business with expert branding, web development & digital marketing. Free consultation available.">
+    
+    <title>Awake Agency Egypt | Premium Design & Branding Services</title>
+    
+    <!-- Preload critical resources -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- PWA Support -->
+    <link rel="manifest" href="manifest.json">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+</head>
+<body>
+    <!-- Sticky Announcement Bar - Urgency -->
+    <div class="announcement-bar">
+        <div class="announcement-content">
+            <span class="announcement-badge">🔥 Limited Offer</span>
+            <p>Get 20% OFF your first project — <strong>Only 3 spots left this month!</strong></p>
+        </div>
+    </div>
+
+    <!-- Mobile-First Sticky Header -->
+    <header class="header">
+        <div class="header-container">
+            <a href="#" class="logo">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                    <path d="M12 2L2 7L12 12L22 7L12 2Z" fill="#8b5cf6"/>
+                    <path d="M2 17L12 22L22 17" stroke="#8b5cf6" stroke-width="2"/>
+                    <path d="M2 12L12 17L22 12" stroke="#8b5cf6" stroke-width="2"/>
+                </svg>
+                <span>Awake</span>
+            </a>
+            
+            <!-- Mobile Menu Toggle -->
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <!-- CTA always visible on mobile -->
+            <a href="https://wa.me/201051923556" class="header-cta">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                </svg>
+                <span class="cta-text">Chat Now</span>
+            </a>
+        </div>
+
+        <!-- Full Screen Mobile Menu -->
+        <nav class="mobile-nav" id="mobileNav">
+            <div class="mobile-nav-content">
+                <a href="#services" class="mobile-nav-link">Our Services</a>
+                <a href="#portfolio" class="mobile-nav-link">Our Work</a>
+                <a href="#pricing" class="mobile-nav-link">Pricing</a>
+                <a href="#testimonials" class="mobile-nav-link">Reviews</a>
+                <a href="#faq" class="mobile-nav-link">FAQ</a>
+                <a href="#contact" class="mobile-nav-link mobile-nav-cta">Get Free Quote</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section - Above the Fold -->
+    <section class="hero" id="home">
+        <div class="hero-container">
+            <!-- Trust Badge -->
+            <div class="hero-trust-badge">
+                <div class="trust-stars">★★★★★</div>
+                <span>4.9/5 from 200+ Egyptian businesses</span>
+            </div>
+
+            <!-- Main Value Proposition -->
+            <h1 class="hero-title">
+                Turn Your Business Into a 
+                <span class="highlight">Powerful Brand</span>
+            </h1>
+            
+            <p class="hero-subtitle">
+                We help Egyptian startups & businesses build memorable brands that attract customers and increase sales — guaranteed results or your money back.
+            </p>
+
+            <!-- Primary CTA - Thumb Reach Zone -->
+            <div class="hero-ctas">
+                <a href="https://wa.me/201051923556" class="btn btn-primary btn-large">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                    </svg>
+                    Get Free Consultation
+                </a>
+                <a href="#portfolio" class="btn btn-secondary">
+                    View Our Work
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M6 9l6 6 6-6"/>
+                    </svg>
+                </a>
+            </div>
+
+            <!-- Social Proof Strip -->
+            <div class="hero-proof">
+                <div class="client-avatars">
+                    <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Client" loading="lazy">
+                    <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Client" loading="lazy">
+                    <img src="https://randomuser.me/api/portraits/men/67.jpg" alt="Client" loading="lazy">
+                    <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Client" loading="lazy">
+                    <span class="avatar-more">+196</span>
+                </div>
+                <p><strong>200+ businesses</strong> across Egypt trust us</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Logos - Social Proof -->
+    <section class="trust-logos">
+        <p class="trust-label">Trusted by leading Egyptian & international brands</p>
+        <div class="logos-scroll">
+            <div class="logos-track">
+                <div class="logo-item">🏢 TechStart Cairo</div>
+                <div class="logo-item">🛒 ShopEgypt</div>
+                <div class="logo-item">🏦 NileBank</div>
+                <div class="logo-item">🍕 Cairo Eats</div>
+                <div class="logo-item">🏥 MediCare Egypt</div>
+                <div class="logo-item">📱 AppMasters</div>
+                <div class="logo-item">🏢 TechStart Cairo</div>
+                <div class="logo-item">🛒 ShopEgypt</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem Agitation Section -->
+    <section class="problem-section">
+        <div class="container">
+            <h2 class="section-title">
+                Is Your Business 
+                <span class="text-danger">Losing Customers</span> 
+                Because of Poor Branding?
+            </h2>
+            
+            <div class="problem-cards">
+                <div class="problem-card">
+                    <span class="problem-icon">😔</span>
+                    <p>Customers can't remember your brand</p>
+                </div>
+                <div class="problem-card">
+                    <span class="problem-icon">📉</span>
+                    <p>Competitors are stealing your market share</p>
+                </div>
+                <div class="problem-card">
+                    <span class="problem-icon">💸</span>
+                    <p>Marketing spend isn't bringing results</p>
+                </div>
+                <div class="problem-card">
+                    <span class="problem-icon">🌐</span>
+                    <p>Your website looks outdated or unprofessional</p>
+                </div>
+            </div>
+
+            <div class="solution-intro">
+                <p class="solution-text">
+                    <strong>You're not alone.</strong> 73% of Egyptian businesses struggle with the same issues. 
+                    The good news? We've helped 200+ businesses just like yours transform their brand and 
+                    <span class="highlight">increase sales by an average of 40%</span>.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section - Clear Product Cards -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Our Services</span>
+                <h2 class="section-title">Everything You Need to Dominate Your Market</h2>
+            </div>
+
+            <div class="services-grid">
+                <!-- Service 1: Brand Strategy -->
+                <div class="service-card">
+                    <div class="service-icon service-icon-purple">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <h3>Brand Strategy & Identity</h3>
+                    <p>Complete brand development including logo, colors, typography, and brand guidelines that make you unforgettable.</p>
+                    <div class="service-meta">
+                        <span class="service-time">⏱️ 2-4 weeks</span>
+                        <span class="service-price">From EGP 15,000</span>
+                    </div>
+                    <a href="#pricing" class="service-link">Learn More →</a>
+                </div>
+
+                <!-- Service 2: Web Development -->
+                <div class="service-card service-popular">
+                    <span class="popular-badge">Most Popular</span>
+                    <div class="service-icon service-icon-pink">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="3" width="20" height="14" rx="2"/>
+                            <path d="M8 21h8M12 17v4"/>
+                        </svg>
+                    </div>
+                    <h3>Website Design & Development</h3>
+                    <p>Fast, mobile-optimized websites that convert visitors into customers. E-commerce, landing pages, or full websites.</p>
+                    <div class="service-meta">
+                        <span class="service-time">⏱️ 3-6 weeks</span>
+                        <span class="service-price">From EGP 25,000</span>
+                    </div>
+                    <a href="#pricing" class="service-link">Learn More →</a>
+                </div>
+
+                <!-- Service 3: Digital Marketing -->
+                <div class="service-card">
+                    <div class="service-icon service-icon-blue">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M18 20V10M12 20V4M6 20v-6"/>
+                        </svg>
+                    </div>
+                    <h3>Digital Marketing</h3>
+                    <p>Facebook, Instagram & Google Ads management. SEO optimization. Social media content that engages and converts.</p>
+                    <div class="service-meta">
+                        <span class="service-time">⏱️ Ongoing</span>
+                        <span class="service-price">From EGP 8,000/mo</span>
+                    </div>
+                    <a href="#pricing" class="service-link">Learn More →</a>
+                </div>
+
+                <!-- Service 4: UI/UX Design -->
+                <div class="service-card">
+                    <div class="service-icon service-icon-orange">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="3" width="18" height="18" rx="2"/>
+                            <path d="M3 9h18M9 21V9"/>
+                        </svg>
+                    </div>
+                    <h3>UI/UX App Design</h3>
+                    <p>Mobile app interfaces that users love. Intuitive designs that increase engagement and reduce customer support.</p>
+                    <div class="service-meta">
+                        <span class="service-time">⏱️ 4-8 weeks</span>
+                        <span class="service-price">From EGP 30,000</span>
+                    </div>
+                    <a href="#pricing" class="service-link">Learn More →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results/Stats Section - Value Proof -->
+    <section class="results-section">
+        <div class="container">
+            <h2 class="section-title">Real Results for Egyptian Businesses</h2>
+            
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number">+40%</div>
+                    <p>Average Sales Increase</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">200+</div>
+                    <p>Projects Delivered</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">15+</div>
+                    <p>Years Experience</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">91%</div>
+                    <p>Client Satisfaction</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section - Visual Proof -->
+    <section class="portfolio" id="portfolio">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Our Work</span>
+                <h2 class="section-title">See How We've Transformed Egyptian Businesses</h2>
+            </div>
+
+            <div class="portfolio-grid">
+                <!-- Project 1 -->
+                <div class="portfolio-card">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=400&fit=crop" alt="FlowBank Project" loading="lazy">
+                        <div class="portfolio-overlay">
+                            <span class="portfolio-result">+65% Customer Acquisition</span>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>FlowBank Egypt</h3>
+                        <p>Fintech Branding & App Design</p>
+                        <div class="portfolio-tags">
+                            <span>Branding</span>
+                            <span>UI/UX</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="portfolio-card">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1531973576160-7125cd663d86?w=600&h=400&fit=crop" alt="Academy.co Project" loading="lazy">
+                        <div class="portfolio-overlay">
+                            <span class="portfolio-result">3x Website Traffic</span>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Academy.co</h3>
+                        <p>E-Learning Platform</p>
+                        <div class="portfolio-tags">
+                            <span>Web Dev</span>
+                            <span>UX Design</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="portfolio-card">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=600&h=400&fit=crop" alt="E-commerce Project" loading="lazy">
+                        <div class="portfolio-overlay">
+                            <span class="portfolio-result">+120% Online Sales</span>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Cairo Marketplace</h3>
+                        <p>E-commerce Website</p>
+                        <div class="portfolio-tags">
+                            <span>E-commerce</span>
+                            <span>Branding</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="portfolio-card">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?w=600&h=400&fit=crop" alt="Restaurant Project" loading="lazy">
+                        <div class="portfolio-overlay">
+                            <span class="portfolio-result">+85% Brand Recognition</span>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Nile Bistro</h3>
+                        <p>Restaurant Branding</p>
+                        <div class="portfolio-tags">
+                            <span>Branding</span>
+                            <span>Marketing</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="portfolio-cta">
+                <a href="https://wa.me/201051923556?text=I%20want%20to%20see%20more%20of%20your%20work" class="btn btn-outline">
+                    See More Projects
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section - Social Proof -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Customer Reviews</span>
+                <h2 class="section-title">What Egyptian Business Owners Say About Us</h2>
+            </div>
+
+            <div class="testimonials-slider">
+                <!-- Testimonial 1 -->
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">★★★★★</div>
+                    <p class="testimonial-text">
+                        "Awake completely transformed our brand. Our sales increased by 45% within 3 months of launching the new website. Best investment we ever made!"
+                    </p>
+                    <div class="testimonial-author">
+                        <img src="https://randomuser.me/api/portraits/men/45.jpg" alt="Ahmed Hassan" loading="lazy">
+                        <div>
+                            <strong>Ahmed Hassan</strong>
+                            <span>CEO, TechStart Cairo</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-badge">
+                        <span>✓ Verified Client</span>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">★★★★★</div>
+                    <p class="testimonial-text">
+                        "Professional, fast, and they truly understand the Egyptian market. Our e-commerce store now outperforms all competitors. Highly recommended!"
+                    </p>
+                    <div class="testimonial-author">
+                        <img src="https://randomuser.me/api/portraits/women/32.jpg" alt="Fatma Ali" loading="lazy">
+                        <div>
+                            <strong>Fatma Ali</strong>
+                            <span>Founder, ShopEgypt</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-badge">
+                        <span>✓ Verified Client</span>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">★★★★★</div>
+                    <p class="testimonial-text">
+                        "They delivered exactly what they promised, on time and within budget. Our app now has a 4.8 star rating thanks to their UX expertise."
+                    </p>
+                    <div class="testimonial-author">
+                        <img src="https://randomuser.me/api/portraits/men/22.jpg" alt="Omar Khaled" loading="lazy">
+                        <div>
+                            <strong>Omar Khaled</strong>
+                            <span>CTO, AppMasters</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-badge">
+                        <span>✓ Verified Client</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Trust Indicators -->
+            <div class="trust-indicators">
+                <div class="trust-item">
+                    <span class="trust-number">4.9</span>
+                    <span class="trust-label">Google Rating</span>
+                </div>
+                <div class="trust-item">
+                    <span class="trust-number">200+</span>
+                    <span class="trust-label">Happy Clients</span>
+                </div>
+                <div class="trust-item">
+                    <span class="trust-number">91%</span>
+                    <span class="trust-label">Recommend Us</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section - Clear Value -->
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Transparent Pricing</span>
+                <h2 class="section-title">Packages Built for Egyptian Businesses</h2>
+                <p class="section-subtitle">No hidden fees. Payment plans available.</p>
+            </div>
+
+            <div class="pricing-grid">
+                <!-- Starter Package -->
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Starter</h3>
+                        <p>Perfect for new businesses</p>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="price-currency">EGP</span>
+                        <span class="price-amount">15,000</span>
+                        <span class="price-period">one-time</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><span class="check">✓</span> Logo Design (3 concepts)</li>
+                        <li><span class="check">✓</span> Brand Color Palette</li>
+                        <li><span class="check">✓</span> Business Card Design</li>
+                        <li><span class="check">✓</span> Social Media Templates (5)</li>
+                        <li><span class="check">✓</span> Brand Guidelines PDF</li>
+                        <li><span class="check">✓</span> 2 Revision Rounds</li>
+                        <li class="disabled"><span class="cross">✗</span> Website Development</li>
+                        <li class="disabled"><span class="cross">✗</span> Marketing Strategy</li>
+                    </ul>
+                    <a href="https://wa.me/201051923556?text=I'm%20interested%20in%20the%20Starter%20package" class="btn btn-outline btn-block">
+                        Get Started
+                    </a>
+                    <p class="pricing-note">💳 Pay in 2 installments</p>
+                </div>
+
+                <!-- Growth Package - Most Popular -->
+                <div class="pricing-card pricing-popular">
+                    <div class="popular-ribbon">Most Popular</div>
+                    <div class="pricing-header">
+                        <h3>Growth</h3>
+                        <p>For businesses ready to scale</p>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="price-currency">EGP</span>
+                        <span class="price-amount">45,000</span>
+                        <span class="price-period">one-time</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><span class="check">✓</span> Everything in Starter</li>
+                        <li><span class="check">✓</span> 5-Page Website (Mobile-First)</li>
+                        <li><span class="check">✓</span> SEO Optimization</li>
+                        <li><span class="check">✓</span> WhatsApp Integration</li>
+                        <li><span class="check">✓</span> Google Analytics Setup</li>
+                        <li><span class="check">✓</span> 3 Months Free Hosting</li>
+                        <li><span class="check">✓</span> Social Media Kit (15 posts)</li>
+                        <li><span class="check">✓</span> Unlimited Revisions</li>
+                    </ul>
+                    <a href="https://wa.me/201051923556?text=I'm%20interested%20in%20the%20Growth%20package" class="btn btn-primary btn-block">
+                        Get Started — Save 20%
+                    </a>
+                    <p class="pricing-note">💳 Pay in 3 installments</p>
+                </div>
+
+                <!-- Enterprise Package -->
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Enterprise</h3>
+                        <p>Full digital transformation</p>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="price-currency">EGP</span>
+                        <span class="price-amount">85,000</span>
+                        <span class="price-period">one-time</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><span class="check">✓</span> Everything in Growth</li>
+                        <li><span class="check">✓</span> E-commerce Website (Unlimited Products)</li>
+                        <li><span class="check">✓</span> Payment Gateway Integration</li>
+                        <li><span class="check">✓</span> CRM Integration</li>
+                        <li><span class="check">✓</span> 3-Month Marketing Campaign</li>
+                        <li><span class="check">✓</span> Dedicated Account Manager</li>
+                        <li><span class="check">✓</span> 6 Months Free Hosting</li>
+                        <li><span class="check">✓</span> Priority Support</li>
+                    </ul>
+                    <a href="https://wa.me/201051923556?text=I'm%20interested%20in%20the%20Enterprise%20package" class="btn btn-outline btn-block">
+                        Get Started
+                    </a>
+                    <p class="pricing-note">💳 Pay in 4 installments</p>
+                </div>
+            </div>
+
+            <!-- Risk Reversal -->
+            <div class="guarantee-section">
+                <div class="guarantee-badge">
+                    <span class="guarantee-icon">🛡️</span>
+                    <div>
+                        <strong>100% Satisfaction Guarantee</strong>
+                        <p>Not happy with the first draft? We'll refund your deposit — no questions asked.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section - Reduce Anxiety -->
+    <section class="process-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">How It Works</span>
+                <h2 class="section-title">Your Journey to a Better Brand</h2>
+            </div>
+
+            <div class="process-steps">
+                <div class="process-step">
+                    <div class="step-number">1</div>
+                    <h3>Free Consultation</h3>
+                    <p>We discuss your goals, challenges, and vision over a 30-minute WhatsApp call.</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">2</div>
+                    <h3>Custom Proposal</h3>
+                    <p>Receive a detailed proposal with timeline, deliverables, and transparent pricing.</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">3</div>
+                    <h3>Design & Build</h3>
+                    <p>Our team creates your brand assets with regular updates and unlimited revisions.</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">4</div>
+                    <h3>Launch & Grow</h3>
+                    <p>We launch your new brand and provide 30 days of free support.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section - Objection Handling -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">FAQ</span>
+                <h2 class="section-title">Common Questions</h2>
+            </div>
+
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        <span>How long does a typical project take?</span>
+                        <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M6 9l6 6 6-6"/>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Most branding projects take 2-4 weeks. Website projects take 3-6 weeks depending on complexity. We'll give you an exact timeline before starting.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        <span>Do you offer payment plans?</span>
+                        <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M6 9l6 6 6-6"/>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes! All packages can be paid in installments. Starter: 2 payments, Growth: 3 payments, Enterprise: 4 payments. No interest charged.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        <span>What if I'm not satisfied with the design?</span>
+                        <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M6 9l6 6 6-6"/>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We offer unlimited revisions on Growth and Enterprise packages. For Starter, you get 2 revision rounds. If you're not happy with the first draft, we'll refund your deposit.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        <span>Do you work with businesses outside Cairo?</span>
+                        <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M6 9l6 6 6-6"/>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Absolutely! We work with clients across Egypt and internationally. Everything is done remotely via WhatsApp, Zoom, and email.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        <span>What do I need to get started?</span>
+                        <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M6 9l6 6 6-6"/>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Just your vision! We'll guide you through a simple questionnaire to understand your brand, target audience, and goals. No prior materials needed.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Section - Urgency -->
+    <section class="final-cta" id="contact">
+        <div class="container">
+            <div class="cta-card">
+                <div class="urgency-badge">
+                    <span>⚡ Limited Availability</span>
+                </div>
+                <h2>Ready to Transform Your Brand?</h2>
+                <p>We only take on 5 new clients per month to ensure quality. Book your free consultation now before spots fill up.</p>
+                
+                <div class="cta-buttons">
+                    <a href="https://wa.me/201051923556?text=Hi!%20I'd%20like%20to%20book%20a%20free%20consultation" class="btn btn-primary btn-large">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                        </svg>
+                        Chat on WhatsApp Now
+                    </a>
+                    <a href="tel:+201051923556" class="btn btn-secondary">
+                        📞 Call Us: 0105 192 3556
+                    </a>
+                </div>
+
+                <p class="cta-note">✓ Free consultation ✓ No commitment ✓ Response within 1 hour</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M12 2L2 7L12 12L22 7L12 2Z" fill="#8b5cf6"/>
+                            <path d="M2 17L12 22L22 17" stroke="#8b5cf6" stroke-width="2"/>
+                            <path d="M2 12L12 17L22 12" stroke="#8b5cf6" stroke-width="2"/>
+                        </svg>
+                        <span>Awake</span>
+                    </div>
+                    <p>Egypt's leading design agency helping businesses build powerful brands that drive growth.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Instagram">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="LinkedIn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Services</h4>
+                        <ul>
+                            <li><a href="#services">Brand Strategy</a></li>
+                            <li><a href="#services">Web Development</a></li>
+                            <li><a href="#services">Digital Marketing</a></li>
+                            <li><a href="#services">UI/UX Design</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Company</h4>
+                        <ul>
+                            <li><a href="#portfolio">Our Work</a></li>
+                            <li><a href="#pricing">Pricing</a></li>
+                            <li><a href="#testimonials">Reviews</a></li>
+                            <li><a href="#faq">FAQ</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Contact</h4>
+                        <ul>
+                            <li>Cairo, Egypt</li>
+                            <li><a href="mailto:hello@awake.agency">hello@awake.agency</a></li>
+                            <li><a href="tel:+201051923556">0105 192 3556</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2025 Awake Agency. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sticky Bottom CTA (Mobile) -->
+    <div class="sticky-bottom-cta">
+        <a href="https://wa.me/201051923556" class="sticky-cta-btn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+            </svg>
+            Get Free Quote on WhatsApp
+        </a>
+    </div>
+
+    <script>
+        // Mobile menu toggle
+        const menuToggle = document.getElementById('menuToggle');
+        const mobileNav = document.getElementById('mobileNav');
+        
+        menuToggle.addEventListener('click', () => {
+            menuToggle.classList.toggle('active');
+            mobileNav.classList.toggle('active');
+            document.body.classList.toggle('menu-open');
+        });
+
+        // Close menu on link click
+        document.querySelectorAll('.mobile-nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                menuToggle.classList.remove('active');
+                mobileNav.classList.remove('active');
+                document.body.classList.remove('menu-open');
+            });
+        });
+
+        // FAQ toggle
+        function toggleFaq(button) {
+            const faqItem = button.parentElement;
+            const isOpen = faqItem.classList.contains('active');
+            
+            // Close all FAQs
+            document.querySelectorAll('.faq-item').forEach(item => {
+                item.classList.remove('active');
+            });
+            
+            // Open clicked FAQ if it wasn't open
+            if (!isOpen) {
+                faqItem.classList.add('active');
+            }
+        }
+
+        // Header scroll effect
+        let lastScroll = 0;
+        const header = document.querySelector('.header');
+        
+        window.addEventListener('scroll', () => {
+            const currentScroll = window.pageYOffset;
+            
+            if (currentScroll > 100) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+            
+            lastScroll = currentScroll;
+        });
+
+        // Intersection Observer for animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate-in');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.service-card, .portfolio-card, .testimonial-card, .pricing-card, .process-step, .stat-card').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>

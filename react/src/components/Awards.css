@@ -1,0 +1,109 @@
+.awards {
+  padding: 80px 40px 100px;
+}
+
+.awards-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.awards-title {
+  font-size: 56px;
+  font-weight: 500;
+  line-height: 1.2;
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.awards-title .text-dark {
+  color: #1a1a1a;
+}
+
+.awards-title .text-light {
+  color: #d0d0d0;
+}
+
+.awards-title em {
+  font-style: italic;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+.awards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.award-card {
+  border: 1px solid #e5e5e5;
+  border-radius: 20px;
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  min-height: 280px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.award-icon {
+  font-size: 32px;
+  margin-bottom: 40px;
+  font-weight: bold;
+}
+
+.award-content {
+  flex: 1;
+}
+
+.award-label {
+  display: block;
+  font-size: 14px;
+  color: #888;
+  margin-bottom: 12px;
+}
+
+.award-description {
+  font-size: 20px;
+  font-weight: 500;
+  color: #1a1a1a;
+  line-height: 1.4;
+}
+
+.award-year {
+  font-size: 16px;
+  color: #888;
+  margin-top: 24px;
+}
+
+@media (max-width: 1024px) {
+  .awards-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .awards-title {
+    font-size: 42px;
+  }
+  
+  .award-card {
+    min-height: auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .awards {
+    padding: 60px 20px 80px;
+  }
+  
+  .awards-title {
+    font-size: 32px;
+    margin-bottom: 40px;
+  }
+  
+  .award-card {
+    padding: 24px;
+  }
+  
+  .award-description {
+    font-size: 16px;
+  }
+}

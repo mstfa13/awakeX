@@ -1,0 +1,44 @@
+.innovation {
+  padding: 80px 40px 100px;
+  text-align: center;
+}
+
+.innovation-container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.innovation-title {
+  font-size: 56px;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.innovation-title .text-dark {
+  color: #1a1a1a;
+}
+
+.innovation-title .text-light {
+  color: #d0d0d0;
+}
+
+.innovation-title em {
+  font-style: italic;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+@media (max-width: 1024px) {
+  .innovation-title {
+    font-size: 42px;
+  }
+}
+
+@media (max-width: 768px) {
+  .innovation {
+    padding: 60px 20px 80px;
+  }
+  
+  .innovation-title {
+    font-size: 36px;
+  }
+}
